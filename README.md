@@ -71,12 +71,6 @@ git clone https://github.com/snehalatapatro/web-development-practice.git
 - Improving frontend development skills.
 - Learning Git and GitHub workflow.
 
-## 📸 Project Preview
-
-*Add a screenshot of your website here once your project is ready.*
-
-<!-- Replace the image path with your screenshot -->
-<!-- ![Website Preview](screenshot.png) -->
 
 ## 👩‍💻 About Me
 
