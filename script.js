@@ -1,20 +1,23 @@
-function add(a, b) {
-    return a + b;
+let shoppingList = ["Milk", "Bread", "Eggs", "Rice"];
+
+console.log("My Shopping List:");
+
+for (let i = 0; i < shoppingList.length; i++) {
+
+    console.log(shoppingList[i]);
+
 }
 
-function subtract(a, b) {
-    return a - b;
-}
+// Add a new item
+shoppingList.push("Butter");
 
-function multiply(a, b) {
-    return a * b;
-}
+console.log("Updated Shopping List:");
 
-function divide(a, b) {
-    return a / b;
-}
+console.log(shoppingList);
 
-console.log("Addition:", add(20, 10));
-console.log("Subtraction:", subtract(20, 10));
-console.log("Multiplication:", multiply(20, 10));
-console.log("Division:", divide(20, 10));
+// Remove the last item
+shoppingList.pop();
+
+console.log("Final Shopping List:");
+
+console.log(shoppingList);
