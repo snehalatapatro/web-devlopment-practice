@@ -1,40 +1,50 @@
-let products = [
-    { name: "Laptop", price: 50000 },
-    { name: "Mouse", price: 500 },
-    { name: "Keyboard", price: 1200 },
-    { name: "Headphones", price: 800 },
-    { name: "Monitor", price: 10000 }
+let students = [
+    {
+        name: "Rahul",
+        marks: 85,
+        branch: "CSE"
+    },
+
+    {
+        name: "Priya",
+        marks: 92,
+        branch: "IT"
+    },
+
+    {
+        name: "Aman",
+        marks: 45,
+        branch: "CSE"
+    },
+
+    {
+        name: "Sneha",
+        marks: 78,
+        branch: "ECE"
+    }
 ];
 
-// 1. Display all product names
-products.forEach(product => {
-    console.log(product.name);
+// Display all students
+
+students.forEach(student => {
+
+    console.log(student.name);
+    console.log(student.marks);
+
 });
 
-// 2. Find products below 1000
-let affordable = products.filter(product => {
-    return product.price < 1000;
+// Find students who scored above 75
+
+let toppers = students.filter(student => {
+    return student.marks > 75;
 });
 
-console.log("Affordable Products:", affordable);
+console.log("Top Students:", toppers);
 
-// 3. Find a particular product
-let selected = products.find(product => {
-    return product.name === "Laptop";
+// Find a particular student
+
+let selected = students.find(student => {
+    return student.name === "Sneha";
 });
 
-console.log("Selected Product:", selected);
-
-// 4. Get all product prices
-let prices = products.map(product => {
-    return product.price;
-});
-
-console.log("All Prices:", prices);
-
-// 5. Calculate total price
-let total = prices.reduce((sum, price) => {
-    return sum + price;
-}, 0);
-
-console.log("Total Price:", total);
+console.log("Selected Student:", selected);
