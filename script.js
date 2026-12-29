@@ -1,23 +1,40 @@
-let shoppingList = ["Milk", "Bread", "Eggs", "Rice"];
+let products = [
+    { name: "Laptop", price: 50000 },
+    { name: "Mouse", price: 500 },
+    { name: "Keyboard", price: 1200 },
+    { name: "Headphones", price: 800 },
+    { name: "Monitor", price: 10000 }
+];
 
-console.log("My Shopping List:");
+// 1. Display all product names
+products.forEach(product => {
+    console.log(product.name);
+});
 
-for (let i = 0; i < shoppingList.length; i++) {
+// 2. Find products below 1000
+let affordable = products.filter(product => {
+    return product.price < 1000;
+});
 
-    console.log(shoppingList[i]);
+console.log("Affordable Products:", affordable);
 
-}
+// 3. Find a particular product
+let selected = products.find(product => {
+    return product.name === "Laptop";
+});
 
-// Add a new item
-shoppingList.push("Butter");
+console.log("Selected Product:", selected);
 
-console.log("Updated Shopping List:");
+// 4. Get all product prices
+let prices = products.map(product => {
+    return product.price;
+});
 
-console.log(shoppingList);
+console.log("All Prices:", prices);
 
-// Remove the last item
-shoppingList.pop();
+// 5. Calculate total price
+let total = prices.reduce((sum, price) => {
+    return sum + price;
+}, 0);
 
-console.log("Final Shopping List:");
-
-console.log(shoppingList);
+console.log("Total Price:", total);
