@@ -1,50 +1,42 @@
-let students = [
-    {
-        name: "Rahul",
-        marks: 85,
-        branch: "CSE"
-    },
+let input = document.getElementById("taskInput");
 
-    {
-        name: "Priya",
-        marks: 92,
-        branch: "IT"
-    },
+let addBtn = document.getElementById("addBtn");
 
-    {
-        name: "Aman",
-        marks: 45,
-        branch: "CSE"
-    },
+let taskList = document.getElementById("taskList");
 
-    {
-        name: "Sneha",
-        marks: 78,
-        branch: "ECE"
+addBtn.addEventListener("click", function() {
+
+    let task = input.value.trim();
+
+    if (task === "") {
+        alert("Please enter a task");
+        return;
     }
-];
 
-// Display all students
+    // Create new list item
+    let li = document.createElement("li");
 
-students.forEach(student => {
+    li.innerText = task;
 
-    console.log(student.name);
-    console.log(student.marks);
+    // Create delete button
+    let deleteBtn = document.createElement("button");
+
+    deleteBtn.innerText = "Delete";
+
+    // Delete task
+    deleteBtn.addEventListener("click", function() {
+
+        li.remove();
+
+    });
+
+    // Add delete button to list item
+    li.appendChild(deleteBtn);
+
+    // Add task to webpage
+    taskList.appendChild(li);
+
+    // Clear input
+    input.value = "";
 
 });
-
-// Find students who scored above 75
-
-let toppers = students.filter(student => {
-    return student.marks > 75;
-});
-
-console.log("Top Students:", toppers);
-
-// Find a particular student
-
-let selected = students.find(student => {
-    return student.name === "Sneha";
-});
-
-console.log("Selected Student:", selected);
