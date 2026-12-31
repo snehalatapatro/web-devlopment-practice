@@ -1,5 +1,13 @@
 let heading = document.getElementById("heading");
 
-heading.innerText = "Welcome to JavaScript";
+document.getElementById("red").addEventListener("click", function() {
+    heading.style.color = "red";
+});
 
-heading.style.color = "blue";
+document.getElementById("blue").addEventListener("click", function() {
+    heading.style.color = "blue";
+});
+
+document.getElementById("green").addEventListener("click", function() {
+    heading.style.color = "green";
+});
