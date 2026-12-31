@@ -1,19 +1,42 @@
-let heading = document.getElementById("heading");
+let input = document.getElementById("taskInput");
 
-document.getElementById("addBtn").addEventListener("click", function() {
+let button = document.getElementById("addBtn");
 
-    heading.classList.add("highlight");
+let list = document.getElementById("taskList");
 
-});
+button.addEventListener("click", function() {
 
-document.getElementById("removeBtn").addEventListener("click", function() {
+    let task = input.value.trim();
 
-    heading.classList.remove("highlight");
+    if (task === "") {
+        alert("Please enter a task");
+        return;
+    }
 
-});
+    // Create list item
+    let li = document.createElement("li");
 
-document.getElementById("toggleBtn").addEventListener("click", function() {
+    li.innerText = task;
 
-    heading.classList.toggle("highlight");
+    // Create delete button
+    let deleteBtn = document.createElement("button");
+
+    deleteBtn.innerText = "Delete";
+
+    // Delete functionality
+    deleteBtn.addEventListener("click", function() {
+
+        li.remove();
+
+    });
+
+    // Add delete button to list item
+    li.appendChild(deleteBtn);
+
+    // Add list item to list
+    list.appendChild(li);
+
+    // Clear input
+    input.value = "";
 
 });
