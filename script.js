@@ -1,13 +1,19 @@
 let heading = document.getElementById("heading");
 
-document.getElementById("red").addEventListener("click", function() {
-    heading.style.color = "red";
+document.getElementById("addBtn").addEventListener("click", function() {
+
+    heading.classList.add("highlight");
+
 });
 
-document.getElementById("blue").addEventListener("click", function() {
-    heading.style.color = "blue";
+document.getElementById("removeBtn").addEventListener("click", function() {
+
+    heading.classList.remove("highlight");
+
 });
 
-document.getElementById("green").addEventListener("click", function() {
-    heading.style.color = "green";
+document.getElementById("toggleBtn").addEventListener("click", function() {
+
+    heading.classList.toggle("highlight");
+
 });
