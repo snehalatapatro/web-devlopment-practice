@@ -1,12 +1,27 @@
-let form = document.getElementById("myForm");
+let count = 0;
 
-form.addEventListener("submit", function(event) {
+let display = document.getElementById("count");
 
-    event.preventDefault();
+document.getElementById("increase").addEventListener("click", function() {
 
-    let name = document.getElementById("username").value;
+    count++;
 
-    document.getElementById("result").innerText =
-        "Welcome " + name;
+    display.innerText = count;
+
+});
+
+document.getElementById("decrease").addEventListener("click", function() {
+
+    count--;
+
+    display.innerText = count;
+
+});
+
+document.getElementById("reset").addEventListener("click", function() {
+
+    count = 0;
+
+    display.innerText = count;
 
 });
