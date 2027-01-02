@@ -1,8 +1,12 @@
-let nameInput = document.getElementById("name");
+let form = document.getElementById("myForm");
 
-nameInput.addEventListener("input", function() {
+form.addEventListener("submit", function(event) {
 
-    document.getElementById("output").innerText =
-        "Hello " + nameInput.value;
+    event.preventDefault();
+
+    let name = document.getElementById("username").value;
+
+    document.getElementById("result").innerText =
+        "Welcome " + name;
 
 });
