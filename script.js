@@ -1,8 +1,8 @@
-let button = document.getElementById("btn");
+let nameInput = document.getElementById("name");
 
-button.addEventListener("click", function() {
+nameInput.addEventListener("input", function() {
 
-    document.getElementById("heading").innerText =
-        "Button Clicked!";
+    document.getElementById("output").innerText =
+        "Hello " + nameInput.value;
 
 });
